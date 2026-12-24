@@ -24,7 +24,8 @@ Estudiante de Informática · C++, Qt, Arduino y POO · construyendo proyectos d
 | [**Dragon Ball Game**](https://github.com/estebancaracol/dragon-ball-game-team14-PF) | Proyecto final: juego de 3 niveles (plataformas, disparos parabólicos y nado) basado en el episodio 18. Incluye entregables de cada momento, diagramas y licencia MIT. | `C++` `Qt` `qmake` |
 | [**Desafío 2 — UdeA Stay**](https://github.com/estebancaracol/D2_UdeAStay) | Sistema de reservas de estadías hogareñas: anfitriones, alojamientos, huéspedes, histórico y persistencia en archivos. Incluye UML, flujos de trabajo e informes. MIT. | `C++17` `POO` |
 | [**Desafío 2 — Simulación de red**](https://github.com/estebancaracol/Desafio_2) | Simulación de estaciones, gerentes, proveedores, precios y ventas con POO. Incluye UML, análisis e informes. | `C++` `POO` |
-| [**Práctica 5 — Bomberman**](https://github.com/estebancaracol/practica5) | Recreación de Bomberman con interfaz gráfica, bombas, enemigos y sprites. Compilación portable con CMake. | `C++` `Qt` `CMake` |
+| [**Práctica 4 — Red de enrutadores**](https://github.com/estebancaracol/Practica4) | Simulador de enrutadores con Dijkstra, tablas de enrutamiento, edición de enlaces y persistencia en archivos. | `C++17` `Dijkstra` `CMake` |
+| [**Práctica 5 — Bomberman**](https://github.com/estebancaracol/practica5) | Recreación completa de Bomberman en Qt: sprites, sonido, niveles, HUD y sistema de récords. | `C++` `Qt` `qmake` |
 | [**Desafío 1 — Arduino / Tinkercad**](https://github.com/estebancaracol/Desafio_1) | Adquisición de 100 muestras analógicas con Arduino, LCD 16x2, botones de inicio/pausa y salida por serie. | `Arduino` `C++` |
 
 ## 📈 Mi progreso
@@ -35,6 +36,8 @@ Este perfil es también un registro de evolución: cada repositorio activo corre
 Informática I  ──►  Laboratorios de Python (archivados)
                           │
 Informática II ──►  Desafío 1: Arduino y señales
+                    ▼
+                    Práctica 4: Red de enrutadores y Dijkstra
                     ▼
                     Práctica 5: Bomberman en Qt
                     ▼
