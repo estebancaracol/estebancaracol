@@ -21,6 +21,7 @@ Estudiante de Informática · C++, Qt, Arduino y POO · construyendo proyectos d
 
 | Proyecto | Descripción | Stack |
 |---|---|---|
+| [**RodriOS**](https://github.com/estebancaracol/RodriOS) | Centro personal para PC: comparte texto y archivos con móviles por Wi-Fi y abre agentes de programación en terminales desde una sola ventana. Incluye gestión de skills y chats integrados. MIT. | `Rust` `WebView2` |
 | [**Dragon Ball Game**](https://github.com/estebancaracol/dragon-ball-game-team14-PF) | Proyecto final: juego de 3 niveles (plataformas, disparos parabólicos y nado) basado en el episodio 18. Incluye entregables de cada momento, diagramas y licencia MIT. | `C++` `Qt` `qmake` |
 | [**Desafío 2 — UdeA Stay**](https://github.com/estebancaracol/D2_UdeAStay) | Sistema de reservas de estadías hogareñas: anfitriones, alojamientos, huéspedes, histórico y persistencia en archivos. Incluye UML, flujos de trabajo e informes. MIT. | `C++17` `POO` |
 | [**Desafío 2 — Simulación de red**](https://github.com/estebancaracol/Desafio_2) | Simulación de estaciones, gerentes, proveedores, precios y ventas con POO. Incluye UML, análisis e informes. | `C++` `POO` |
